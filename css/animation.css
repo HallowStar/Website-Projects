@@ -1,0 +1,598 @@
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideRight {
+  from {
+    transform: translateX(-50%);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0%);
+    opacity: 1;
+  }
+}
+
+@keyframes slideLeft {
+  from {
+    transform: translateX(50%);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0%);
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(50%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0%);
+    opacity: 1;
+  }
+}
+
+@keyframes appearRight {
+  from {
+    width: 100%;
+  }
+  to {
+    width: 0;
+  }
+}
+
+@keyframes rightAnimationOut {
+  from {
+    opacity: 1;
+    transform: translate(0%, -50%);
+  }
+  to {
+    transform: translate(200%, -50%) scale(0.5);
+    opacity: 0;
+  }
+}
+@keyframes leftAnimationIn {
+  from {
+    transform: translate(200%, -50%) scale(0.5);
+    opacity: 0;
+  }
+  to {
+    transform: translate(0%, -50%) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes rightAnimationIn {
+  from {
+    transform: translate(-200%, -50%) scale(0.5);
+    opacity: 0;
+  }
+  to {
+    transform: translate(0%, -50%) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes leftAnimationOut {
+  to {
+    transform: translate(-200%, -50%) scale(0.5);
+    opacity: 0;
+  }
+}
+
+@keyframes leftIn {
+  from {
+    opacity: 0;
+    transform: translateX(-50%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes rightIn {
+  from {
+    opacity: 0;
+    transform: translateX(50%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes upIn {
+  from {
+    opacity: 0;
+    transform: translateY(50%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes downIn {
+  from {
+    opacity: 0;
+    transform: translateY(50%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Home Page Animation */
+
+/* Hero Page Animation */
+
+.hero .hero-content h2:first-of-type.hero-hidden {
+  opacity: 0;
+}
+
+.hero .hero-content h2:first-of-type.hero-hidden.hero-show {
+  animation: slideRight 1s ease-in-out forwards;
+}
+
+.hero .hero-content h2:nth-of-type(2).hero-hidden {
+  opacity: 0;
+}
+
+.hero .hero-content h2:nth-of-type(2).hero-hidden.hero-show {
+  animation: slideLeft 1s ease-in-out forwards;
+  animation-delay: 0.3s;
+}
+
+.hero .hero-content h2:last-of-type.hero-hidden {
+  opacity: 0;
+}
+
+.hero .hero-content h2:last-of-type.hero-hidden.hero-show {
+  animation: slideRight 1s ease-in-out forwards;
+  animation-delay: 0.5s;
+  margin-bottom: 1rem;
+}
+
+.hero .hero-content p.hero-hidden {
+  opacity: 0;
+}
+
+.hero .hero-content p.hero-hidden.hero-show {
+  animation: slideUp 1s ease-in-out forwards;
+  animation-delay: 0.7s;
+}
+
+.hero .hero-content .hero-buttons a.hero-hidden {
+  opacity: 0;
+}
+
+.hero .hero-content .hero-buttons a.hero-hidden.hero-show {
+  animation: slideRight 1s ease-in-out forwards;
+  animation-delay: 0.9s;
+}
+
+.hero .hero-image.hero-hidden {
+  opacity: 0;
+}
+
+.hero .hero-image.hero-hidden.hero-show {
+  animation: slideLeft 1s ease-in-out forwards;
+  animation-delay: 1.1s;
+}
+
+/* Start of Brief History Section */
+/* Main Class : brief-hidden & brief-show*/
+
+/* Main Heading */
+.brief-history h2.brief-hidden {
+  opacity: 0;
+}
+
+.brief-history h2.brief-hidden.brief-show {
+  animation: scaleIn 1s ease forwards;
+}
+
+/* Image */
+.brief-history .summary-images.brief-hidden {
+  opacity: 0;
+}
+
+.brief-history .summary-images.brief-hidden.brief-show {
+  animation: leftIn 1s ease forwards;
+  animation-delay: 0.3s;
+}
+
+/* Summary Heading */
+.brief-history h3.brief-hidden {
+  opacity: 0;
+}
+
+.brief-history h3.brief-hidden.brief-show {
+  animation: rightIn 1s ease forwards;
+  animation-delay: 0.5s;
+}
+
+.brief-history .summary-content p.brief-hidden {
+  opacity: 0;
+}
+
+.brief-history .summary-content p.brief-hidden.brief-show {
+  animation: rightIn 1s ease forwards;
+  animation-delay: 0.7s;
+}
+
+.brief-history .summary-bars .bar.brief-hidden {
+  opacity: 0;
+}
+
+.brief-history .summary-bars .bar.brief-hidden.brief-show {
+  animation: scaleIn 1s ease forwards;
+  animation-delay: 0.9s;
+}
+
+.brief-history .summary-buttons .summary-button.brief-hidden {
+  opacity: 0;
+}
+
+.brief-history .summary-buttons .summary-button.brief-hidden.brief-show {
+  animation: scaleIn 1s ease forwards;
+  animation-delay: 1.1s;
+}
+
+/* Timeline Section*/
+
+.timeline h2.timeline-hidden {
+  opacity: 0;
+}
+
+.timeline h2.timeline-hidden.timeline-show {
+  animation: scaleIn 1s ease forwards;
+}
+
+.timeline .timeline-menu button.timeline-hidden {
+  opacity: 0;
+}
+
+.timeline .timeline-menu button:first-of-type.timeline-hidden.timeline-show {
+  animation: leftIn 1s ease forwards;
+  animation-delay: 0.3s;
+}
+
+.timeline .timeline-menu button:nth-of-type(2).timeline-hidden.timeline-show {
+  animation: leftIn 1s ease forwards;
+  animation-delay: 0.5s;
+}
+
+.timeline .timeline-menu button:nth-of-type(3).timeline-hidden.timeline-show {
+  animation: leftIn 1s ease forwards;
+  animation-delay: 0.7s;
+}
+
+.timeline .timeline-menu button:last-of-type.timeline-hidden.timeline-show {
+  animation: leftIn 1s ease forwards;
+  animation-delay: 0.9s;
+}
+
+/* .timeline .timeline-card .timeline-box.timeline-hidden {
+  opacity: 0;
+  transition: opacity 1s;
+  transition-delay: 1s;
+}
+
+.timeline .timeline-card .timeline-box.timeline-hidden.timeline-show {
+  opacity: 1;
+} */
+
+/* Future Section */
+
+.future h2.future-hidden {
+  opacity: 0;
+}
+
+.future h2.future-hidden.future-show {
+  animation: leftIn 1s ease forwards;
+}
+
+.future .modern-trend img.future-hidden {
+  opacity: 0;
+}
+
+.future .modern-trend img.future-hidden.future-show {
+  animation: leftIn 1s ease forwards;
+  animation-delay: 0.3s;
+}
+
+.future .modern-trend h3.future-hidden {
+  opacity: 0;
+}
+
+.future .modern-trend h3.future-hidden.future-show {
+  animation: leftIn 1s ease forwards;
+  animation-delay: 0.5s;
+}
+
+.future .modern-trend p.future-hidden {
+  opacity: 0;
+}
+
+.future .modern-trend p.future-hidden.future-show {
+  animation: leftIn 1s ease forwards;
+  animation-delay: 0.7s;
+}
+
+.future .modern-trend a.future-hidden {
+  opacity: 0;
+}
+
+.future .modern-trend a.future-hidden.future-show {
+  animation: leftIn 1s ease forwards;
+  animation-delay: 0.9s;
+}
+
+.future .future-trend img.future-hidden {
+  opacity: 0;
+}
+
+.future .future-trend img.future-hidden.future-show {
+  animation: scaleIn 1s ease forwards;
+  animation-delay: 0.3s;
+}
+
+.future .future-trend h3.future-hidden {
+  opacity: 0;
+}
+
+.future .future-trend h3.future-hidden.future-show {
+  animation: rightIn 1s ease forwards;
+  animation-delay: 0.5s;
+}
+
+.future .future-trend p.future-hidden {
+  opacity: 0;
+}
+
+.future .future-trend p.future-hidden.future-show {
+  animation: rightIn 1s ease forwards;
+  animation-delay: 0.7s;
+}
+
+.future .future-trend a.future-hidden {
+  opacity: 0;
+}
+
+.future .future-trend a.future-hidden.future-show {
+  animation: rightIn 1s ease forwards;
+  animation-delay: 0.9s;
+}
+
+.generator h2.generator-hidden {
+  opacity: 0;
+}
+
+.generator h2.generator-hidden.generator-show {
+  animation: scaleIn 1s ease forwards;
+  animation-delay: 0.3s;
+}
+
+.generator .generator-content p.generator-hidden {
+  opacity: 0;
+}
+
+.generator .generator-content p.generator-hidden.generator-show {
+  animation: downIn 1s ease forwards;
+  animation-delay: 0.5s;
+}
+
+.generator button.generator-hidden {
+  opacity: 0;
+}
+
+.generator button.generator-hidden.generator-show {
+  animation: rightIn 1s ease forwards;
+  animation-delay: 0.7s;
+}
+
+.quote blockquote p.quote-hidden {
+  opacity: 0;
+}
+
+.quote blockquote p.quote-hidden.quote-show {
+  animation: scaleIn 1s ease forwards;
+}
+
+.quote blockquote footer.quote-hidden {
+  opacity: 0;
+}
+
+.quote blockquote footer.quote-hidden.quote-show {
+  animation: scaleIn 1s ease forwards;
+  animation-delay: 0.3s;
+}
+
+/* Timeline Page */
+
+.hero .hero-content h1.time-hidden {
+  opacity: 0;
+}
+
+.hero .hero-content h1.time-hidden.time-show {
+  animation: rightIn 1s ease forwards;
+}
+
+.hero .hero-content p.time-hidden {
+  opacity: 0;
+}
+
+.hero .hero-content p.time-hidden.time-show {
+  animation: leftIn 1s ease forwards;
+  animation-delay: 0.3s;
+}
+
+.article .article-box .article-content h2.time-hidden {
+  opacity: 0;
+}
+
+.article .article-box .article-content h2.time-hidden.time-show {
+  animation: leftIn 1s ease forwards;
+  animation-delay: 0.3s;
+}
+
+.article .article-box .article-content p.time-hidden {
+  opacity: 0;
+}
+
+.article .article-box .article-content p.time-hidden.time-show {
+  animation: leftIn 1s ease forwards;
+  animation-delay: 0.5s;
+}
+
+.article .article-box .article-content figure.time-hidden {
+  opacity: 0;
+}
+
+.article .article-box .article-content figure.time-hidden.time-show {
+  animation: rightIn 1s ease forwards;
+  animation-delay: 0.5s;
+}
+
+.article .article-box .article-content:last-of-type() p.time-hidden {
+  opacity: 0;
+}
+
+.article .article-box .article-content p.time-hidden.time-show {
+  animation: scaleIn 1s ease forwards;
+  animation-delay: 0.7s;
+}
+
+.article-container
+  .article-box:nth-of-type(even)
+  .article-content
+  h2.time-hidden {
+  opacity: 0;
+}
+
+.article-container
+  .article-box:nth-of-type(even)
+  .article-content
+  h2.time-hidden.time-show {
+  animation: rightIn 1s ease forwards;
+  animation-delay: 0.3s;
+}
+
+.article-container
+  .article-box:nth-of-type(even)
+  .article-content
+  figure.time-hidden {
+  opacity: 0;
+}
+
+.article-container
+  .article-box:nth-of-type(even)
+  .article-content
+  figure.time-hidden.time-show {
+  animation: leftIn 1s ease forwards;
+  animation-delay: 0.5s;
+}
+
+/* Modern & Future Page */
+
+.card .card-box.card-hidden {
+  opacity: 0;
+}
+
+.card .card-box.card-hidden.card-show {
+  animation: leftIn 1s ease forwards;
+}
+
+.card .card-box:last-of-type.card-hidden {
+  opacity: 0;
+}
+
+.card .card-box:last-of-type.card-hidden.card-show {
+  animation: rightIn 1s ease forwards;
+}
+
+#main .hero .hero-content h1.hero-hidden {
+  opacity: 0;
+}
+
+#main .hero .hero-content h1.hero-hidden.hero-show {
+  animation: rightIn 1s ease forwards;
+}
+
+#main .hero .hero-content p.hero-hidden {
+  opacity: 0;
+}
+
+#main .hero .hero-content p.hero-hidden.hero-show {
+  animation: leftIn 1s ease forwards;
+  animation-delay: 0.3s;
+}
+
+.modern-content h2.modern-hidden {
+  opacity: 0;
+}
+
+.modern-content h2.modern-hidden.modern-show {
+  animation: leftIn 1s ease forwards;
+}
+
+.modern-content p.modern-hidden {
+  opacity: 0;
+}
+
+.modern-content p.modern-hidden.modern-show {
+  animation: leftIn 1s ease forwards;
+  animation-delay: 0.5s;
+}
+
+.modern-content .card-info .card-title img.modern-hidden {
+  opacity: 0;
+}
+
+.modern-content .card-info .card-title img.modern-hidden.modern-show {
+  animation: downIn 1s ease forwards;
+  animation-delay: 0.7s;
+}
+
+.modern-content .card-info .card-title h2.modern-hidden {
+  opacity: 0;
+}
+
+.modern-content .card-info .card-title h2.modern-hidden.modern-show {
+  animation: upIn 1s ease forwards;
+  animation-delay: 0.9s;
+}
+
+.modern-content .modern-slider.modern-hidden {
+  opacity: 0;
+}
+
+.modern-content .modern-slider.modern-hidden.modern-show {
+  animation: scaleIn 1s ease forwards;
+}

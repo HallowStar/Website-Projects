@@ -1,0 +1,134 @@
+[
+  {
+    "heading": "Early Digital",
+    "subtitle": "The launch of 3G networks in 2006 and the rapid rise of Facebook by 2008 transformed Indonesia’s internet era from driving mass mobile internet adoption and making social media a central part of everyday communication.",
+    "year": "2006-2009",
+    "background_image": "img/early-digital.jpg",
+    "contents": [
+      {
+        "heading": "3G Era (2006)",
+        "paragraph": {
+          "one": "The commercial launch of 3G networks in Indonesia during 2006–2009 marked a pivotal technological leap, enabling Indonesians to access the internet on their phones for the first time beyond slow dial-up or fixed-line connections. The video calling and high-speed browsing was first tested by Telkomsel in a few cities like Jakarta and Surabaya. The official commercial then launched on September 14, 2006, initially serving Jakarta with around 300 base transceiver stations (Node B), scaling to over 600 by year’s end. By March 2007, Telkomsel expanded 3G coverage to 33 cities, even spreading rapidly to urban centers, before gradually expanding to smaller towns and more remote subdistricts over the following years.",
+          "rest": "At the same time, the competitive landscape among GSM and CDMA operators sparked rapid growth and innovation. The number of cell phone users in Indonesia grew at approximately 31% each year between 2006–2010, with a total of around 200 million by the end of it. The rise of smartphones like Apple iPhone 3G in 2009, further popularized mobile internet."
+        },
+        "image": "img/telkomsel.jpg",
+        "source": "https://www.suara.com/bisnis/2022/07/14/103635/telkomsel-mulai-hentikan-layanan-3g-pada-20-juli-pelanggan-diharap-migrasi-ke-4g-atau-5g",
+        "alt": "The Telkomsel logo, representing the 3G network era in Indonesia."
+      },
+      {
+        "heading": "Birth of Facebook (2008)",
+        "paragraph": {
+          "one": "The arrival of Facebook gained a massive amount of attractions from Indonesians around 2008, following its global rise, and quickly overtook local and regional platforms like Friendster. Its cleaner interface, real-name policy, and easier mobile accessibility, especially with the growing availability of 3G networks made it a hit among teenage users there. In 2009, Facebook had become the most visited website in the country, with millions of Indonesians using it to connect with friends online and share status updates online. This ultimately established Facebook as a dominant force in the country’s Internet growth. The rise of mobile-first internet use meant that social media quickly came to replace SMS and MMS as the default form of digital communication here. This early popularity in social media set the stage for Indonesia's later reputation as one of the world's most active social media nations.",
+          "rest": null
+        },
+        "image": "img/facebook.png",
+        "source": "https://www.techinasia.com/facebook-64-million-monthly-users-indonesia-answers-question-open-jakarta-office",
+        "alt": "The Facebook logo with the Indonesia Island ."
+      }
+    ]
+  },
+  {
+    "heading": "Social Media Era",
+    "subtitle": "In the early 2010’s, Indonesia saw a social media and e-commerce boom, with Instagram increasing influencer culture and visual trends while platforms like Tokopedia, Bukalapak, and Shopee transformed Indonesia into Southeast Asia’s leading digital economies.",
+    "year": "2010-2015",
+    "background_image": "img/social-media-bg.jpg",
+    "contents": [
+      {
+        "heading": "Social Media Boom (2010)",
+        "paragraph": {
+          "one": "Instagram officially launched in October 2010 and saw explosive global growth—hitting 100 million users by February 2013 and 400 million by September 2015. In Indonesia, Instagram’s popularity steadily climbed in the early‑ to mid‑2010s alongside the rise of mobile internet access. By March 2024, Instagram had amassed over 90 million users in Indonesia, accounting for nearly a third of the population, with a dominant user base in the 18–34 age segment. This explosive adoption was driven by visual storytelling trends, influencer culture, and mobile‑friendly interface designs that resonated especially with millennials and Gen Z in urban centers.",
+          "rest": "Within the 2010–2015 window, Indonesians embraced Instagram as more than just a photo app, it became a key channel for direct messaging and content branding especially for fashion, food trends, and digital marketing. The platform’s popularity surged as smartphone ownership increased and users migrated from static Facebook feeds to more dynamic, image‑centric feeds. By 2015, Instagram was firmly embedded in Indonesia’s online social landscape, forming a cornerstone of influencer culture and digital interaction."
+        },
+        "image": "img/sosial-media-img.jpg",
+        "source": "https://www.getkobe.com/blog/overview-of-social-media-in-indonesia-in-2023/",
+        "alt": "Cubes of Popular Social Media Company (Instagram, Facebook, Whatsapp, etc)"
+      },
+      {
+        "heading": "E-commerce growth (2014)",
+        "paragraph": {
+          "one": "While social media rises, e-commerce also surged in popularity. Platforms such as Tokopedia and Bukalapak had an increase in popularity from 2014 onward, transforming Indonesia's digital economy. Tokopedia (founded in 2009), Bukalapak (2010), and Shopee (opened in Indonesia in 2015), were pivotal in popularizing online buying and selling, especially following increased investor funding and the penetration of mobile internet.",
+          "rest": "These platforms revolutionized how transactions were conducted, enabling secure online payments through virtual accounts, and e-wallets (GoPay, OVO) which reduced the reliance on physical cash and built trust in online commerce among Indonesian users. As a result, by the late 2010s, e-commerce became an integral part of Indonesian society, influencing retail habits, driving logistics innovation, and enabling vast digital marketplace ecosystems, reflected in Indonesia's emergence as one of Southeast Asia's top e-commerce markets."
+        },
+        "image": "img/ecommerce.jpg",
+        "source": "https://student-activity.binus.ac.id/imcb/2024/10/shopee-vs-tokopedia-2-e-commerce-yang-bersaing-untuk-mendapatkan-hasil-marketing-yang-meningkat/",
+        "alt": "Tokopedia vs Shopee Popularity"
+      }
+    ]
+  },
+  {
+    "heading": "Digital Acceleration Era",
+    "subtitle": "From 2015 onward, Indonesia’s digital leap was fueled by the 4G rollout, YouTube’s content boom, the rapid rise of e-wallets like OVO and DANA, and the shift to cashless, mobile-first lifestyles which transforms how Indonesians connect, consume, and transact.",
+    "year": "2016-2019",
+    "background_image": "img/digital-acc-bg.jpg",
+    "contents": [
+      {
+        "heading": "Streaming Era (2016)",
+        "paragraph": {
+          "one": "The streaming revolution began taking hold in Indonesia during this era, shifting users from traditional broadcast television to on-demand content. YouTube, which had already gained traction in the early 2010s, exploded in popularity between 2016 and 2019. The availability of affordable Android smartphones combined with cheaper 4G internet enabled users even in second-tier cities to consume video content daily.",
+          "rest": "Indonesian creators like Atta Halilintar, Ria Ricis, and Baim Wong gained massive audiences, with subscriber counts surpassing 10–20 million by 2019. The ability to make content such as music, vlog, gaming, news and many more have hyped most people during that time. This led to content creation turned into a viable career, giving rise to the term 'YouTuber' as a recognized profession. As of now, according to the Global Media Insight, Indonesia has reached over 144 million Youtube users making it the 4th most Youtube users in the world in 2025."
+        },
+        "image": "img/streaming.jpg",
+        "source": "https://www.azmilaw.com/insights/legal-industry-confronts-netflix-and-disney-navigating-the-legal-landscape-of-movie-streaming-platforms-in-malaysia/",
+        "alt": "Images of different streaming platforms"
+      },
+      {
+        "heading": "4G Era (2017)",
+        "paragraph": {
+          "one": "The 4G era in Indonesia began in December 2015, when President Joko Widodo officially launched nationwide 4G telecommunications services on the 1,800 MHz frequency, marking a historic shift in the country’s digital landscape. This launch enabled a substantial increase in mobile internet speeds—from an average of 2.5 Mbps in 2014 to 25 Mbps in 2024—reflecting Indonesia's rapid digital transformation over the past decade.",
+          "rest": "The introduction of 4G LTE was a catalyst for the country’s digital economy, improving not only the quality and speed of internet access but also supporting new economic opportunities and resilience, particularly during the COVID-19 pandemic, which saw the digital sector become a key economic stabilizer. Major telecommunications providers like Telkomsel, Indosat Ooredoo, XL, Hutchison 3, and Smartfren rapidly adopted 4G, expanding coverage especially as the government prioritized digital infrastructure as part of its national agenda. A critical development was the completion of the Palapa Ring project in 2019, a $1.5 billion initiative that deployed over 35,000 km of land and sea fiber-optic cables, aiming to provide 4G internet access to more than 500 regencies, including many in remote and rural areas. The government further accelerated digital access, bringing 4G signals to over 12,500 villages by the end of 2023, well ahead of prior schedules aiming for 2032."
+        },
+        "image": "img/4g-img.webp",
+        "source": "https://www.liputan6.com/tekno/read/2209896/jelang-era-4g-pelanggan-2g-di-indonesia-masih-180-juta",
+        "alt": "An illustration of the 4G network and its increased speed in Indonesia."
+      },
+      {
+        "heading": "E-wallet Rise (2018)",
+        "paragraph": {
+          "one": "Indonesia's e-wallet era began around 2018, marked by the launch of major digital payment platforms such as OVO (introduced in 2017) and DANA (2018). In just its first year, DANA amassed 20 million users and processed up to 1.5 million transactions per day by June 2019. On a national level, electronic wallet transactions surged dramatically—rising by 210% from 943 million in 2017 to 2.9 billion in 2018. The value of these digital transactions also saw massive growth, tripling from $1.5 billion to $3.32 billion, reflecting how quickly Indonesians embraced cashless payments.",
+          "rest": "The impact on daily life was profound. E-wallets made digital payments accessible to millions, especially benefiting the 52% of Indonesians who were previously unbanked, enabling them to participate in the formal digital economy. These platforms simplified access to online services, public transportation, and in-store purchases. A major accelerator came in 2019 with the launch of QRIS (Quick Response Code Indonesian Standard), which standardized QR codes across all platforms. In just 18 months, QRIS enabled over 10.5 million merchants including small warungs and roadside vendors—to accept digital payments, advancing financial inclusion and strengthening Indonesia's move toward a cashless society. All of this reduced the reliance of cash payments as more people began carrying digital wallets on their phones instead of physical money, and many businesses started preferring digital payments due to their ease of tracking and reduced security risks. This transformation helped shape a new norm where cash is no longer king, especially in major cities like Jakarta."
+        },
+        "image": "img/e-wallet.png",
+        "source": "https://kr-asia.com/crack-open-every-wallet-indonesias-crowded-fintech-sector-is-about-to-change",
+        "alt": "A visual representation of the growth of e-wallet transactions in Indonesia."
+      }
+    ]
+  },
+  {
+    "heading": "Pandemic Era",
+    "subtitle": "Indonesia’s robotics era is poised for rapid growth, driven by advancements in automation, AI integration, and smart manufacturing, with industries like agriculture, healthcare, and logistics increasingly adopting robotics to improve efficiency and productivity; the country’s expanding tech talent pool, supportive government initiatives, and rising investment in innovation position it to become a regional leader in robotic development and application.",
+    "year": "2020-2023",
+    "background_image": "img/pandemic-bg.jpg",
+    "contents": [
+      {
+        "heading": "Video Conferencing Platform Era (2020)",
+        "paragraph": {
+          "one": "The rapid adoption of video conferencing platforms became central to daily life during this time. Zoom and Google Meet saw explosive growth in usage, serving not only offices but schools, universities, religious gatherings, and even social events. These platforms allowed millions to collaborate remotely, with a notable increase in both formal (office meetings, classes) and informal (family gatherings, virtual ceremonies) video-based interactions.",
+          "rest": "By mid-2020, Indonesia ranked among the top users of Zoom in Southeast Asia, around 82% of them used it for remote work communications with usage spanning from office meetings to online religious services. These platforms became synonymous with the 'new normal', dramatically shifting how people interacted and collaborated. Now The average user attended about 5.4 video calls per week by 2025, up from 3.8 two years earlier, showing increased reliance on these platforms for communication across both professional and personal contexts"
+        },
+        "image": "img/video-conferencing.png",
+        "source": "https://zapier.com/blog/best-video-conferencing-apps/",
+        "alt": "Video conferencing platforms such as Google Meet and Zoom"
+      },
+      {
+        "heading": "Rise of Online Learning (2020)",
+        "paragraph": {
+          "one": "As video conferencing platforms grow, online learning also became the primary mode of education for students around Indonesia from just 10% of total education delivery pre-pandemic (2019) to 30% by 2021. Platforms such as Google Classroom, Microsoft Teams, and Edmodo became standard tools for teachers and students. Major local platforms such as Ruangguru, Zenius, Quipper, and Pahamify dominated, seeing large growth in enrollments and app downloads—driven by school closures, government digital education initiatives, and increasing internet and smartphone penetration (over 76% and 70% of the population, respectively, by 2021).",
+          "rest": null
+        },
+        "image": "img/online-learning.jpg",
+        "source": "https://www.graduateprogram.org/blog/online-learning-platforms-what-you-need-to-know/",
+        "alt": "Illustration of online learning during the pandemic era."
+      },
+      {
+        "heading": "5G Era (2021)",
+        "paragraph": {
+          "one": "The 5G era in Indonesia began during the COVID-19 pandemic, with commercial 5G services first launched in 2021 by major operators including Telkomsel, Indosat Ooredoo, and XL Axiata. Initially, 5G deployment was limited to selected urban areas, covering about 4.6% of the population with around 347,000 5G connections by the end of 2021. The government, through the Ministry of Communication and Information Technology (Kominfo), established a 5G task force and strategic roadmap focusing on priority areas like provincial capitals in Java, key tourist destinations, the new national capital Nusantara, and industry sectors. During the pandemic, this 5G rollout supported accelerating digital transformation, helping sectors like healthcare, education, and public services adapt to new demands amidst social restrictions.",
+          "rest": "The pandemic underscored the vital role of high-speed, low-latency connectivity that 5G could offer, especially for telemedicine, smart city applications, and digital services which expanded rapidly during COVID-19. Operators managed spectrum scarcity by refarming existing bands from 3G to support 5G and 4G expansion. The government planned to further open mid-band and low-band spectrum (like 700 MHz and 3.5 GHz) through 2024 to expand 5G coverage beyond major cities and promote a more inclusive digital ecosystem. Despite early-stage coverage, 5G during the pandemic symbolized Indonesia's push toward advanced connectivity that would underpin post-pandemic economic recovery, innovation, and digital inclusion across its vast archipelago."
+        },
+        "image": "img/5g-era.png",
+        "source": "https://www.linkedin.com/pulse/revolutionizing-connectivity-get-ready-5g-era-oilgasm",
+        "alt": "An infographic showing the 5G rollout and its early deployment in Indonesia."
+      }
+    ]
+  }
+]

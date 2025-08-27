@@ -1,0 +1,1124 @@
+/* Start of Navbar */
+
+.header {
+  background-color: var(--secondary-color);
+  color: #fff;
+  padding: 1.5rem 5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid black;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 999;
+}
+
+.header .header-title {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.7rem;
+  position: relative;
+}
+
+.header .header-title::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--secondary-color);
+  animation: appearRight 1s ease-in-out forwards;
+}
+
+.header .header-nav a {
+  font-family: "Poppins", sans-serif;
+  color: white;
+  margin-right: 2.5rem;
+  margin-top: 0.8rem;
+  transition: all 0.5s ease;
+}
+
+.header .header-nav a::before {
+  content: "";
+  width: 100%;
+  height: 50%;
+  background-color: var(--secondary-color);
+  position: absolute;
+  right: -50%;
+  animation: appearRight 3s ease-in-out forwards;
+  animation-delay: 0.3s;
+}
+
+.header .header-nav a:hover {
+  color: var(--accent-color);
+}
+
+.header .header-nav a::after {
+  content: "";
+  display: block;
+  padding-bottom: 0.3rem;
+  border-bottom: 0.1rem solid var(--accent-color);
+  transform: scaleX(0);
+  transition: all 0.5s ease;
+}
+
+.header .header-nav a:hover::after {
+  transform: scaleX(0.5);
+}
+
+.header .header-hamburger {
+  display: none;
+  color: white;
+}
+
+/* End of Navbar */
+
+/* Start of Hero Section */
+
+.main {
+  margin-top: 5.5rem;
+}
+
+.hero {
+  height: calc(100vh - 5rem);
+  background-color: var(--secondary-color);
+  color: #fff;
+  display: flex;
+  z-index: -1;
+}
+
+.hero .hero-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 8rem;
+}
+
+.hero .hero-content h2 {
+  font-size: 3rem;
+  line-height: 1.2;
+  margin-bottom: 0.2rem;
+  opacity: 0;
+}
+
+.hero .hero-content h2:last-of-type {
+  margin-bottom: 1rem;
+}
+
+.hero .hero-content span {
+  display: block;
+  margin-bottom: 0.2rem;
+}
+
+.hero .hero-content p {
+  font-size: 1.3rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  padding-right: 3rem;
+}
+
+.hero .hero-content .hero-buttons a {
+  color: white;
+  background-color: var(--accent-color);
+  font-size: 1.3rem;
+  padding: 0.75em 1.5em;
+  margin-right: 1.5rem;
+  border: 1px solid transparent;
+  border-radius: 15px;
+  transition: all 0.5s ease;
+}
+
+.hero .hero-content .hero-buttons a:first-of-type {
+  box-shadow: 0 0 15px rgba(239, 68, 68, 0.6);
+}
+
+.hero .hero-content .hero-buttons a:hover {
+  background-color: transparent;
+  border: 1px solid white;
+  box-shadow: 0 0 20px rgba(239, 68, 68, 0.9);
+}
+
+.hero .hero-content .hero-buttons a:last-of-type {
+  background-color: transparent;
+  border: 1px solid white;
+}
+
+.hero .hero-content .hero-buttons a:last-of-type:hover {
+  background-color: var(--accent-color);
+  border: 1px solid var(--accent-color);
+}
+
+.hero .hero-image {
+  width: 45%;
+  object-fit: cover;
+  object-position: 10% 50%;
+  border-radius: 50% 0 0 50%;
+  box-shadow: 0 0 15px black;
+  opacity: 0;
+}
+
+/* End of Hero Section */
+
+/* Start of Summary Section */
+
+.brief-history,
+.timeline,
+.future {
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  padding: 2rem 5rem;
+}
+
+.brief-history h2,
+.timeline h2,
+.future h2 {
+  text-align: center;
+  font-size: 3rem;
+  margin-top: 1.5rem;
+}
+
+.summary-container {
+  margin-top: 1rem;
+  padding: 3rem;
+  display: flex;
+}
+
+.summary-container .summary-images figure {
+  border-radius: 10px;
+  transition: 0.5s;
+}
+
+.summary-container .summary-images figure figcaption {
+  font-size: 0.8rem;
+  color: lightslategray;
+  text-align: center;
+  margin-top: 4px;
+  padding-left: 1rem;
+}
+
+.summary-container .summary-images img {
+  border-radius: 10px;
+}
+
+.summary-container .summary-content {
+  max-width: 40%;
+  text-align: justify;
+  margin-left: 4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.summary-par {
+  display: flex;
+  flex-direction: row;
+  gap: 3rem;
+  overflow: hidden;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+}
+
+.summary-container .summary-content .summary {
+  min-width: 100%;
+  scroll-snap-align: start;
+  scroll-padding-top: 6rem;
+}
+
+.summary-container .summary-content h3 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.summary-container .summary-content p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+.summary-container .summary-content .summary-bars {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.summary-container .summary-content .summary-bars .bar {
+  width: 30px;
+  height: 5px;
+  background-color: var(--secondary-color);
+}
+
+.summary-container .summary-content .summary-bars .bar.active {
+  background-color: transparent;
+  border: 0.1px solid black;
+}
+
+.summary-container .summary-buttons {
+  color: var(--secondary-color);
+  display: flex;
+  justify-content: center;
+  padding: 1rem 2rem;
+  gap: 1rem;
+}
+
+.summary-container .summary-buttons .summary-button {
+  background-color: var(--primary-color);
+  padding: 1rem 1.3rem;
+  border: 1px solid black;
+  border-radius: 50%;
+  position: relative;
+  transition: 0.5s;
+}
+
+.summary-container .summary-buttons .summary-button.active {
+  background-color: lightgray;
+  color: var(--primary-color);
+}
+
+.summary-container .summary-buttons a:hover {
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+}
+
+/* End Summary */
+
+/* Start of Timeline Section */
+
+.timeline {
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  padding: 1rem 5rem;
+}
+
+.timeline-container {
+  min-height: 45rem;
+  position: relative;
+}
+
+.timeline .timeline-menu {
+  margin-top: 3rem;
+  display: flex;
+  justify-content: center;
+  gap: 8rem;
+}
+
+.timeline .timeline-menu .menu {
+  background-color: transparent;
+  font-size: 1.2rem;
+  padding: 0.75rem 2.5rem;
+  border: 1px solid black;
+  border-radius: 10px;
+  transition: all 0.5s;
+}
+
+.timeline .timeline-menu .menu:hover {
+  background-color: var(--accent-color);
+  color: white;
+}
+
+.timeline .timeline-menu .menu.active {
+  background-color: var(--accent-color);
+  color: white;
+}
+
+.timeline-container .timeline-button {
+  font-size: 1.5rem;
+  background-color: black;
+  border-radius: 50%;
+  border: 1px solid black;
+  color: white;
+  padding: 1.3rem 1.5rem;
+  transition: all 0.5s;
+  cursor: pointer;
+}
+
+.timeline-container .timeline-button:hover {
+  background-color: #fff;
+  color: black;
+}
+
+.timeline-container .timeline-button.next {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+}
+
+.timeline-container .timeline-button.prev {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+}
+
+.timeline-container .timeline-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 80%;
+  margin: 0 auto;
+  list-style-type: none;
+}
+
+.timeline-container .timeline-card .timeline-box {
+  max-width: 350px;
+  text-align: center;
+  border: 1px solid black;
+  border-radius: 10px;
+  position: absolute;
+  top: 50%;
+  opacity: 0;
+  transform: translateY(-50%);
+  box-shadow: var(--box-shadow);
+  transition: opacity 0.8s ease;
+  overflow: hidden;
+}
+
+.timeline-card .timeline-box[data-active] {
+  z-index: 3;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.timeline-card .timeline-box .timeline-content {
+  background-color: white;
+  padding: 1rem;
+}
+
+.timeline-container .timeline-card .timeline-box img {
+  width: 450px;
+  object-fit: cover;
+  object-position: 0% 0%;
+  height: 280px;
+}
+
+.timeline-card .timeline-box .timeline-content h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.timeline-card .timeline-box .timeline-content p {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+
+.timeline-card .timeline-box .timeline-content a {
+  background-color: var(--accent-color);
+  color: white;
+  padding: 0.75rem 1rem;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  transition: 0.5s;
+}
+
+.timeline-card .timeline-box .timeline-content a:hover {
+  background-color: transparent;
+  color: black;
+  border: 1px solid black;
+}
+
+/* End of Timeline Section */
+
+/* Start of Future Section */
+
+.modern-container {
+  padding: 2rem;
+  margin-top: 1rem;
+  display: flex;
+  gap: 2.5rem;
+}
+
+.modern-container .modern-trend {
+  flex: 1 1 40%;
+}
+
+.modern-container .modern-trend img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  object-position: 0% 25%;
+  border-radius: 10px;
+  box-shadow: var(--box-shadow);
+}
+
+.modern-container .modern-trend h3 {
+  font-size: 2rem;
+  margin: 1.5rem 0 0.5rem;
+}
+
+.modern-container .modern-trend p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+.modern-container .modern-trend a,
+.modern-container .future-trend .trend a {
+  font-size: 1rem;
+  background-color: var(--accent-color);
+  color: var(--primary-color);
+  margin-top: 1rem;
+  padding: 1em 1.2em;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  transition: all 0.5s;
+}
+
+.modern-container .modern-trend a:hover,
+.modern-container .future-trend a:hover {
+  background-color: transparent;
+  color: var(--secondary-color);
+  border: 1px solid black;
+}
+
+.modern-container .future-trend {
+  flex: 1 1 50%;
+}
+
+.modern-container .future-trend .trend {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 4rem;
+}
+
+.modern-container .future-trend .trend img {
+  width: 320px;
+  height: 300px;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: var(--box-shadow);
+}
+
+.modern-container .future-trend .trend-content {
+  margin-left: 1rem;
+}
+
+.modern-container .future-trend .trend h3 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.modern-container .future-trend .trend p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+/* End Of Future Section */
+
+/* Start of Generate Section */
+
+.generator {
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+  margin-bottom: 6rem;
+  padding: 0 5rem;
+}
+
+.generator hr {
+  display: block;
+  width: 50%;
+  margin: 3rem auto 0.5rem;
+}
+
+.generator h2 {
+  font-size: 3rem;
+  margin-top: 3.5rem;
+  text-align: center;
+}
+
+.generator .generator-content p {
+  text-align: center;
+  font-size: 1.3rem;
+  margin-top: 1.5rem;
+  font-weight: 200;
+}
+
+.generator .generator-content button {
+  font-size: 1.2rem;
+  display: block;
+  padding: 1rem 2rem;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background-color: var(--accent-color);
+  color: var(--primary-color);
+  margin: 2.5rem auto;
+  transition: all 0.5s;
+}
+
+.generator .generator-content button:hover {
+  background-color: transparent;
+  border: 1px solid var(--primary-color);
+}
+
+.generator .fun-fact-generator {
+  text-align: center;
+}
+
+.generator .fun-fact-generator.fade-in {
+  animation: fadeIn 0.5s linear;
+}
+
+.generator .fun-fact-generator h3 {
+  font-size: 1.7rem;
+  margin: 4rem 0 1rem;
+  transition: all 0.5s;
+}
+
+.generator .fun-fact-generator h4 {
+  font-size: 1.4rem;
+  transition: all 0.5s;
+}
+
+.generator .fun-fact-generator p {
+  padding: 0 5rem;
+  line-height: 1.8;
+  transition: all 0.5s;
+}
+
+/* End of Generate Section */
+
+/* Start of Quote Section*/
+
+.quote {
+  background-color: var(--primary-color);
+  background-image: url(../img/quote-image.jpg);
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: 10%;
+  color: var(--primary-color);
+  padding: 15rem 7rem;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+}
+
+.quote::before {
+  content: "";
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    rgba(30, 30, 30, 1) 5%,
+    rgba(30, 30, 30, 0.3) 25%
+  );
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.quote blockquote {
+  font-family: "Lora", sans-serif;
+  font-size: 2.1rem;
+  line-height: 1.7;
+  background-color: rgba(30, 30, 30, 0.8);
+  margin: 0 2rem;
+  padding: 4rem 5rem;
+  border-radius: 15px;
+  position: relative;
+}
+
+.quote blockquote::before {
+  content: '"';
+  font-family: "Dancing Script", cursive;
+  position: absolute;
+  font-size: 10rem;
+  top: -100px;
+  left: 5px;
+}
+
+.quote blockquote::after {
+  font-family: "Dancing Script", cursive;
+  content: '"';
+  font-size: 10rem;
+  position: absolute;
+  bottom: -100px;
+  right: 5px;
+  rotate: 180deg;
+}
+
+.quote blockquote p {
+  font-weight: 500;
+  margin-bottom: 2rem;
+}
+
+.quote blockquote footer {
+  font-size: 1.3rem;
+}
+
+/* End of Quote Section*/
+
+/* Start of Footer Section */
+
+.footer {
+  background-color: black;
+  color: white;
+  padding: 3.5rem 7% 1.5rem;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: 1fr 1fr 1fr 1.5fr;
+}
+
+.footer .footer-info {
+  width: auto;
+}
+
+.footer h3 {
+  font-size: 1.2em;
+  font-weight: bold;
+  padding-bottom: 15px;
+  margin-bottom: 10px;
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.footer p {
+  color: #aaa;
+  padding-bottom: 5px;
+}
+
+.footer p span:hover {
+  color: white;
+  transition: all 0.5s ease;
+}
+
+.footer p span {
+  display: inline-block;
+  padding-bottom: 8px;
+  position: relative;
+}
+
+.footer .footer-link {
+  padding-right: 10px;
+}
+
+.footer .footer-sponsor {
+  flex-direction: column;
+}
+
+.footer .footer-sponsor a {
+  display: block;
+  color: #aaa;
+  padding-bottom: 10px;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.5s ease;
+}
+
+.footer .footer-sponsor a:hover {
+  color: #fff;
+}
+
+.footer .footer-media a {
+  color: #aaa;
+  padding-right: 0.75rem;
+  transition: all 0.5s ease;
+}
+
+.footer .footer-media a:hover {
+  color: white;
+  padding-right: 0.75rem;
+}
+
+.footer-copyright p {
+  background-color: black;
+  padding-bottom: 30px;
+  text-align: center;
+  color: white;
+}
+
+/* End of Footer Section */
+
+/* Media Breakpoints */
+/* Laptop */
+@media all and (max-width: 975px) {
+  html {
+    font-size: 75%;
+  }
+
+  /* Start of Brief History Section */
+  .summary-container {
+    flex-direction: column;
+    scroll-padding: 0rem;
+  }
+
+  .summary-container .summary-content {
+    max-width: 100%;
+    margin: 3rem 0;
+  }
+
+  .summary-container .summary-content p {
+    font-size: 1.4rem;
+  }
+
+  /* End of Brief History Section */
+
+  /* Start of Timeline Section */
+
+  .timeline-container {
+    min-height: 55rem;
+    position: relative;
+  }
+
+  .timeline-card .timeline-box .timeline-content h3 {
+    font-size: 1.6rem;
+  }
+
+  .timeline-card .timeline-box .timeline-content p {
+    font-size: 1.2rem;
+  }
+
+  .timeline-card .timeline-box .timeline-content a {
+    font-size: 1.2rem;
+    padding: 0.75em 1em;
+  }
+
+  .timeline .timeline-circle {
+    margin-top: 3rem;
+  }
+
+  .timeline .timeline-circle .circle {
+    background-color: var(--secondary-color);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+  }
+
+  /* End of Timeline Section */
+
+  /* Start of Future Section */
+
+  .modern-container {
+    flex-direction: column;
+  }
+
+  .modern-container .modern-trend h3 {
+    margin-top: 3rem;
+  }
+
+  .modern-container .modern-trend p,
+  .modern-container .future-trend .trend-content p {
+    font-size: 1.5rem;
+  }
+
+  .modern-container .future-trend .trend img {
+    width: 270px;
+    height: 380px;
+    margin-right: 1.3rem;
+  }
+
+  .modern-container .modern-trend a,
+  .modern-container .future-trend .trend-content a {
+    font-size: 1.2rem;
+  }
+
+  /* End of Future Section */
+
+  /* Start of Quote Section */
+
+  .quote blockquote::before {
+    top: -80px;
+    left: 0;
+  }
+
+  .quote blockquote::after {
+    bottom: -70px;
+  }
+
+  /* End of Quote Section */
+}
+
+/* Tablet */
+
+@media all and (max-width: 768px) {
+  html {
+    font-size: 75%;
+  }
+
+  /* Start of Navbar  */
+
+  .header .header-nav {
+    text-align: center;
+    background-color: rgb(60, 60, 60, 0.85);
+    display: block;
+    position: absolute;
+    top: 99%;
+    right: -100%;
+    width: 30rem;
+    height: 100vh;
+    transition: right 1s ease;
+    backdrop-filter: blur(10px);
+    z-index: 999;
+  }
+
+  .header.show .header-nav {
+    right: 0;
+  }
+
+  .header .header-nav a {
+    display: block;
+    font-size: 2rem;
+    margin-top: 5rem;
+  }
+
+  .header .header-nav a:hover::after {
+    transform: scaleX(0.1);
+  }
+
+  .header .header-hamburger {
+    display: block;
+    border: none;
+    background-color: transparent;
+  }
+
+  .blur {
+    transition: filter 1s ease;
+    filter: blur(10px);
+  }
+
+  /* End of Future Section */
+
+  /* Start of Hero Section */
+  .hero {
+    position: relative;
+    z-index: 1;
+  }
+
+  .hero .hero-image {
+    width: 100%;
+    border-radius: 0;
+    height: calc(100vh - 5rem);
+    background-color: rgb(0, 0, 0, 0.5);
+    box-shadow: none;
+    object-position: 0% 50%;
+  }
+
+  .hero .hero-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+    padding: 0;
+    text-align: center;
+    z-index: 888;
+  }
+
+  .hero .hero-content h2 {
+    font-size: 4.2rem;
+  }
+
+  .hero .hero-content p {
+    padding: 0;
+  }
+
+  .hero .hero-content p,
+  .hero .hero-content .hero-buttons a {
+    font-size: 1.8rem;
+    margin-top: 1.5rem;
+  }
+
+  .hero::after {
+    content: "";
+    display: block;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+      to top,
+      rgba(30, 30, 30) 8%,
+      rgba(0, 0, 0, 0.3) 100%
+    );
+    z-index: 0;
+  }
+
+  .brief-history h2,
+  .timeline h2,
+  .future h2,
+  .generator h2 {
+    font-size: 3.5rem;
+  }
+
+  /* End of Hero Section */
+
+  /* Start of Brief History Section */
+
+  .summary-container .summary-images figure figcaption {
+    margin-top: 10px;
+    font-size: 1.2rem;
+  }
+
+  .summary-container .summary-content h3 {
+    font-size: 2.3rem;
+  }
+
+  .summary-container .summary-content p {
+    font-size: 1.7rem;
+    line-height: 1.8;
+  }
+
+  /* End of Brief History Section */
+
+  .timeline .timeline-menu {
+    gap: 4rem;
+  }
+
+  /* Start of Generator Section */
+
+  .generator .fun-fact-generator h3 {
+    transition: all 0.5s;
+
+    font-size: 2rem;
+    margin: 4rem 0 1rem;
+  }
+
+  .generator .fun-fact-generator h4 {
+    transition: all 0.5s;
+
+    font-size: 1.6rem;
+  }
+
+  .generator .fun-fact-generator p {
+    font-size: 1.4rem;
+    transition: all 0.5s;
+    padding: 0 5rem;
+    line-height: 1.8;
+  }
+
+  /* End of Timeline Section */
+
+  .footer {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer h3 {
+    font-size: 1.8rem;
+  }
+
+  .footer p {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .footer a {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .footer-copyright p {
+    font-size: 1.4rem;
+    padding-top: 1rem;
+  }
+}
+
+/* Mobile */
+@media all and (max-width: 570px) {
+  html {
+    font-size: 60%;
+  }
+
+  /* Start of Timeline Section */
+
+  .timeline {
+    padding: 1rem 2rem;
+  }
+
+  .timeline .timeline-menu .menu {
+    font-size: 1.5rem;
+  }
+
+  .timeline-container .timeline-card .timeline-box {
+    max-width: 300px;
+  }
+
+  .timeline-card .timeline-box .timeline-content {
+    background-color: white;
+    padding: 1.5rem 2.5rem;
+  }
+
+  .timeline-card .timeline-box .timeline-content h3 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+  }
+
+  .timeline-card .timeline-box .timeline-content p {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .timeline-card .timeline-box .timeline-content a {
+    font-size: 1.5rem;
+  }
+
+  .timeline-container .timeline-card .timeline-box img {
+    width: 450px;
+    object-fit: cover;
+    object-position: 0% 0%;
+    height: 180px;
+  }
+
+  /* End of Timeline Section */
+
+  /* Start of Future Section */
+
+  .modern-container {
+    flex-direction: column;
+  }
+
+  .modern-container .modern-trend h3 {
+    margin-top: 3rem;
+    font-size: 2.3rem;
+  }
+
+  .modern-container .future-trend .trend-content h3 {
+    margin-top: 2rem;
+    font-size: 2.3rem;
+  }
+
+  .modern-container .modern-trend p,
+  .modern-container .future-trend .trend-content p {
+    font-size: 1.7rem;
+  }
+
+  .modern-container .future-trend .trend img {
+    width: 100%;
+    margin-right: 1.3rem;
+  }
+
+  .modern-container .future-trend .trend {
+    flex-direction: column;
+  }
+
+  .modern-container .modern-trend a,
+  .modern-container .future-trend .trend-content a {
+    font-size: 1.5rem;
+  }
+
+  /* End of Future Section */
+
+  /* Start of Generator Section */
+
+  .generator .generator-content p {
+    font-size: 1.7rem;
+    margin-bottom: 1rem;
+  }
+
+  .generator .generator-content button {
+    font-size: 1.8rem;
+  }
+
+  /* End of Timeline Section */
+
+  /* Start of Quote Section */
+
+  .quote blockquote::before {
+    top: -60px;
+    left: 0;
+  }
+
+  .quote blockquote::after {
+    bottom: -60px;
+  }
+
+  /* End of Quote Section */
+}

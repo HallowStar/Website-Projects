@@ -1,0 +1,393 @@
+/*  Start of Navbar  */
+
+header {
+  width: 100%;
+  background-color: var(--secondary-color);
+  color: #fff;
+  padding: 1.5rem 5rem;
+  border-bottom: 1px solid black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  z-index: 999;
+}
+
+.header .header-title {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.7rem;
+  position: relative;
+}
+
+.header .header-title::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--secondary-color);
+  animation: appearRight 1s ease-in-out forwards;
+}
+
+.header .header-nav a {
+  font-family: "Poppins", sans-serif;
+  color: white;
+  margin-right: 2.5rem;
+  margin-top: 0.8rem;
+  transition: all 0.5s ease;
+}
+
+.header .header-nav a::before {
+  content: "";
+  width: 100%;
+  height: 50%;
+  background-color: var(--secondary-color);
+  position: absolute;
+  right: -50%;
+  animation: appearRight 3s ease-in-out forwards;
+  animation-delay: 0.3s;
+}
+
+.header .header-nav a:hover {
+  color: var(--accent-color);
+}
+
+.header .header-nav a::after {
+  content: "";
+  display: block;
+  padding-bottom: 0.3rem;
+  border-bottom: 0.1rem solid var(--accent-color);
+  transform: scaleX(0);
+  transition: all 0.5s ease;
+}
+
+.header .header-nav a:hover::after {
+  transform: scaleX(0.5);
+}
+
+.header .header-hamburger {
+  display: none;
+  color: white;
+}
+
+/* End of Navbar  */
+
+/* Start of Hero Section */
+
+.hero {
+  background-color: var(--secondary-color);
+  background-image: url(../img/early-digital.jpg);
+  background-size: cover;
+  background-attachment: fixed;
+  color: var(--primary-color);
+  height: calc(100vh - 5rem);
+  margin-top: 5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.hero .hero-content {
+  width: 60%;
+  text-align: center;
+  z-index: 1;
+}
+
+.hero .hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 1.2rem;
+}
+
+.hero .hero-content p {
+  font-size: 1.3rem;
+  font-weight: 300;
+  line-height: 1.6;
+  padding-inline: 3rem;
+}
+
+/* End of Hero Section */
+
+/* Start of Article Section */
+
+.article {
+  padding: 5rem 2rem;
+}
+
+.article-container {
+  margin-top: 2rem;
+  max-width: 80%;
+  margin: 0 auto;
+}
+
+.article-container p {
+  text-align: justify;
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+.article-container .article-box:nth-of-type(even) .article-content {
+  flex-direction: row-reverse;
+}
+
+.article-container
+  .article-box:nth-of-type(even)
+  .article-content
+  .article-text {
+  margin-left: 3rem;
+  flex: 1 1 40rem;
+}
+
+.article-container .article-box .article-content:nth-of-type(odd) {
+  display: flex;
+  justify-content: center;
+}
+
+.article-container .article-box .article-content:nth-of-type(even) {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 7rem;
+}
+
+.article-container .article-content .article-text {
+  margin-right: 3rem;
+  flex: 1 1 50rem;
+}
+
+.article-container .article-content .article-text h2 {
+  font-size: 2rem;
+  font-weight: bolder;
+  margin-bottom: 0.5rem;
+}
+
+.article-container .article-content figure {
+  flex: 1 1 40rem;
+  padding: 1rem;
+}
+
+.article-container .article-content figure img {
+  max-width: 100%;
+}
+
+.article-container .article-content figure figcaption {
+  color: lightgray;
+  font-size: 0.8rem;
+  margin-top: 0.75rem;
+  padding-left: 1rem;
+  text-align: center;
+}
+
+/* End of Article Section */
+
+/* Start of Footer Section */
+
+.footer {
+  background-color: black;
+  color: white;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: 1fr 1fr 1fr 1.5fr;
+  padding: 3.5rem 7% 1.5rem;
+}
+
+.footer .footer-info {
+  width: auto;
+}
+
+.footer h3 {
+  font-size: 1.2em;
+  font-weight: bold;
+  padding-bottom: 15px;
+  margin-bottom: 10px;
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.footer p {
+  color: #aaa;
+  padding-bottom: 5px;
+}
+
+.footer p span:hover {
+  transition: all 0.5s ease;
+  color: white;
+}
+
+.footer p span {
+  display: inline-block;
+  position: relative;
+  padding-bottom: 8px;
+}
+
+.footer .footer-link {
+  padding-right: 10px;
+}
+
+.footer .footer-sponsor {
+  flex-direction: column;
+}
+
+.footer .footer-sponsor a {
+  display: block;
+  color: #aaa;
+  padding-bottom: 10px;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.5s ease;
+}
+
+.footer .footer-sponsor a:hover {
+  color: #fff;
+}
+
+.footer .footer-media a {
+  color: #aaa;
+  padding-right: 0.75rem;
+  transition: all 0.5s ease;
+}
+
+.footer .footer-media a:hover {
+  color: white;
+  padding-right: 0.75rem;
+}
+
+.footer-copyright p {
+  background-color: black;
+  padding-bottom: 30px;
+  text-align: center;
+  color: white;
+}
+
+/* End of Footer Section */
+
+/* Media Query Breakpoints */
+
+/* Laptop */
+@media all and (max-width: 975px) {
+  html {
+    font-size: 75%;
+  }
+}
+
+/* Tablet */
+@media all and (max-width: 768px) {
+  html {
+    font-size: 75%;
+  }
+
+  /* Start of Navbar */
+  .header .header-nav {
+    text-align: center;
+    background-color: rgb(60, 60, 60, 0.85);
+    display: block;
+    position: absolute;
+    top: 99%;
+    right: -100%;
+    width: 30rem;
+    height: 100vh;
+    transition: right 1s ease;
+    backdrop-filter: blur(10px);
+    z-index: 999;
+  }
+
+  .header.show .header-nav {
+    right: 0;
+  }
+
+  .header .header-nav a {
+    display: block;
+    font-size: 2rem;
+    margin-top: 5rem;
+  }
+
+  .header .header-nav a:hover::after {
+    transform: scaleX(0.1);
+  }
+
+  .header .header-hamburger {
+    display: block;
+    background-color: transparent;
+    border: none;
+  }
+
+  .blur {
+    transition: filter 1s ease;
+    filter: blur(10px);
+  }
+
+  /* End of Navbar */
+
+  /* Start of Hero */
+
+  .hero .hero-content h1 {
+    font-size: 4rem;
+  }
+
+  .hero .hero-content p {
+    font-size: 1.6rem;
+  }
+
+  /* End of Hero */
+
+  /* Start of Article Container */
+
+  .article-container p {
+    font-size: 1.5rem;
+  }
+
+  .article-container .article-box .article-content {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+
+  .article-container .article-box .article-content:nth-of-type(odd) {
+    flex-direction: column-reverse;
+  }
+
+  .article-container .article-content .article-text {
+    flex: none;
+    margin-bottom: 1.5rem;
+  }
+
+  .article-container
+    .article-box:nth-of-type(even)
+    .article-content
+    .article-text {
+    margin-left: 1rem;
+    flex: none;
+  }
+
+  .article-container .article-content figure {
+    flex: none;
+    margin-bottom: 2rem;
+  }
+
+  .article-container .article-content figure figcaption {
+    font-size: 1.2rem;
+  }
+
+  /* End of Article Container */
+
+  .footer {
+    grid-template-columns: 1fr 1.5fr;
+    text-align: center;
+  }
+}
+
+/* Mobile */
+@media all and (max-width: 570px) {
+  html {
+    font-size: 60%;
+  }
+}
